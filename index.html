@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Desknode — Premium workspace accessories for the modern professional.">
+  <meta name="tiktok-domain-verification" content="PLACEHOLDER_VERIFICATION_CODE">
+  <title>Desknode — Workspace Accessories</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0D1B2A;
+      --navy-light: #112236;
+      --navy-mid: #1A2E45;
+      --teal: #00D4AA;
+      --teal-dim: #00b894;
+      --text: #E8EEF4;
+      --text-muted: #8EA5BC;
+      --border: #1E3450;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--navy);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* NAV */
+    nav {
+      width: 100%;
+      background: var(--navy-light);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--teal);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-brand span {
+      color: var(--text);
+      font-weight: 300;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 0.3px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--teal); }
+
+    /* HERO */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .logo-mark {
+      width: 72px;
+      height: 72px;
+      background: var(--teal);
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 2rem;
+    }
+
+    .logo-mark svg {
+      width: 40px;
+      height: 40px;
+      fill: var(--navy);
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      margin-bottom: 0.4rem;
+    }
+
+    h1 .accent { color: var(--teal); }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 2.5rem;
+      font-weight: 400;
+    }
+
+    .divider {
+      width: 48px;
+      height: 3px;
+      background: var(--teal);
+      border-radius: 2px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .description {
+      max-width: 560px;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 3rem;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 2rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      letter-spacing: 0.3px;
+    }
+
+    .btn-primary {
+      background: var(--teal);
+      color: var(--navy);
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-dim);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      transform: translateY(-1px);
+    }
+
+    /* FEATURES */
+    .features {
+      width: 100%;
+      max-width: 900px;
+      margin-top: 5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      text-align: left;
+    }
+
+    .feature-card {
+      background: var(--navy-light);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .feature-icon {
+      font-size: 1.6rem;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+
+    .feature-card h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .feature-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer a {
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover { color: var(--teal); }
+
+    footer .sep { opacity: 0.3; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 1.2rem; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-brand" href="/">Desk<span>node</span></a>
+    <ul class="nav-links">
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="mailto:support@desknode.com">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="logo-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <!-- Simple desk/node icon: monitor + node dot -->
+        <rect x="6" y="8" width="28" height="18" rx="3"/>
+        <rect x="16" y="26" width="8" height="4"/>
+        <rect x="12" y="30" width="16" height="2" rx="1"/>
+        <circle cx="32" cy="8" r="4"/>
+      </svg>
+    </div>
+
+    <h1><span class="accent">Desk</span>node</h1>
+    <p class="tagline">Workspace Accessories</p>
+    <div class="divider"></div>
+
+    <p class="description">
+      Desknode curates and delivers premium desk and workspace accessories designed
+      to elevate your productivity. From cable management to ergonomic essentials,
+      everything your setup needs — shipped straight to your door.
+    </p>
+
+    <div class="cta-group">
+      <a href="mailto:support@desknode.com" class="btn btn-primary">Get in Touch</a>
+      <a href="/terms" class="btn btn-outline">Terms of Service</a>
+      <a href="/privacy" class="btn btn-outline">Privacy Policy</a>
+    </div>
+
+    <div class="features" aria-label="Key features">
+      <div class="feature-card">
+        <span class="feature-icon" aria-hidden="true">&#128230;</span>
+        <h3>Fast Fulfillment</h3>
+        <p>Orders fulfilled by trusted third-party suppliers with estimated delivery in 5–15 business days.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon" aria-hidden="true">&#10003;</span>
+        <h3>Curated Selection</h3>
+        <p>Every product is hand-picked for quality, aesthetics, and workspace compatibility.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon" aria-hidden="true">&#128100;</span>
+        <h3>Customer First</h3>
+        <p>Questions or issues? Reach our support team anytime at support@desknode.com.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Desknode. Tampa, FL.</span>
+    <span class="sep">|</span>
+    <a href="/terms">Terms of Service</a>
+    <span class="sep">|</span>
+    <a href="/privacy">Privacy Policy</a>
+    <span class="sep">|</span>
+    <a href="mailto:support@desknode.com">support@desknode.com</a>
+  </footer>
+
+</body>
+</html>
